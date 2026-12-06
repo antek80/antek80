@@ -1,8 +1,8 @@
-### Hi, I'm Antoni Borawski — AI Systems Architect at [Miscat.tech](https://miscat.tech)
+### Antoni Borawski — [Miscat.tech](https://miscat.tech)
 
-We design and deploy **Autonomous AI Agents**, **Model Context Protocol (MCP) Gateways**, **Private Enterprise LLMs**, and **GraphRAG Knowledge Pipelines**.
+Building B2B backend systems in **Go & PostgreSQL**, two-way **ERP & KSeF 2.0 integrations** (Comarch Optima, Subiekt GT/nexo, enova365), and **private AI / MCP tooling** with zero-data-retention architectures.
 
-- **Official Website:** [https://miscat.tech](https://miscat.tech)
-- **AI Engineering Research & Benchmarks (PL):** [https://miscat.tech/pl/blog/](https://miscat.tech/pl/blog/)
-- **AI Engineering Research & Benchmarks (EN):** [https://miscat.tech/en/blog/](https://miscat.tech/en/blog/)
-- **Reference Architecture Repository:** [antek80/miscat-ai-mcp-architecture](https://github.com/antek80/miscat-ai-mcp-architecture)
+- **Website:** [https://miscat.tech](https://miscat.tech)
+- **Open-Source Go Validator (KSeF FA(2)/FA(3)):** [antek80/ksef-fa3-validator](https://github.com/antek80/ksef-fa3-validator) — zero-dependency XML validator & CLI (NIP mod-11, NRB mod-97, VAT totals, MF SHA-256 QR verification URL, ~16 µs/invoice)
+- **Free Client-Side KSeF Tools:** [KSeF XML Batch Viewer & Cost Calculator](https://miscat.tech/pl/narzedzia/)
+- **Technical Guides:** [Blog PL](https://miscat.tech/pl/blog/) · [Blog EN](https://miscat.tech/en/blog/)
